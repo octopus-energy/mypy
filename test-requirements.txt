@@ -6,7 +6,7 @@
 #
 attrs==23.1.0
     # via -r test-requirements.in
-black==24.1.1
+black==26.3.1
     # via -r test-requirements.in
 cfgv==3.4.0
     # via pre-commit
@@ -38,7 +38,7 @@ packaging==23.2
     # via
     #   black
     #   pytest
-pathspec==0.11.2
+pathspec==1.0.4
     # via black
 platformdirs==3.11.0
     # via
@@ -61,6 +61,8 @@ pytest-cov==4.1.0
     # via -r test-requirements.in
 pytest-xdist==3.3.1
     # via -r test-requirements.in
+pytokens==0.4.1
+    # via black
 pyyaml==6.0.1
     # via pre-commit
 ruamel-yaml==0.17.40
