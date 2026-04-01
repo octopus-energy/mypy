@@ -18,7 +18,7 @@ distlib==0.3.7
     # via virtualenv
 execnet==2.0.2
     # via pytest-xdist
-filelock==3.12.4
+filelock==3.25.2
     # via
     #   -r test-requirements.in
     #   virtualenv
@@ -77,7 +77,7 @@ types-setuptools==68.2.0.0
     # via -r build-requirements.txt
 typing-extensions==4.8.0
     # via -r mypy-requirements.txt
-virtualenv==20.24.5
+virtualenv==20.36.1
     # via pre-commit
 
 # The following packages are considered to be unsafe in a requirements file:
